@@ -1,0 +1,2 @@
+obj\Release\net10.0/Catalog.cs \
+obj\Release\net10.0/CatalogGrpc.cs: ../Shared/catalog.proto

@@ -1,0 +1,19 @@
+syntax = "proto3";
+option csharp_namespace = "Shop.Grpc";
+
+service Catalog {
+  rpc GetProducts (ProductsRequest) returns (ProductsReply);
+  rpc StreamProducts (ProductsRequest) returns (stream Product);
+}
+
+message ProductsRequest { int32 count = 1; }
+
+message Product {
+  int32 id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+  int32 stock = 5;
+}
+
+message ProductsReply { repeated Product products = 1; }

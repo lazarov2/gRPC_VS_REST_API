@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Benchmark/Benchmark.csproj" />
+  <Project Path="GrpcServer/GrpcServer.csproj" />
+  <Project Path="RestServer/RestServer.csproj" />
+</Solution>
